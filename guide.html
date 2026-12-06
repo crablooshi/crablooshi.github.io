@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="How to use Flow: quick start, keyboard shortcuts and accessibility features.">
+  <title>Guide — Flow</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+
+  <header>
+    <a class="logo" href="index.html">Flow</a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="boards.html">Boards</a>
+      <a href="guide.html" aria-current="page">Guide</a>
+      <a href="sources.html">Sources</a>
+    </nav>
+    <span class="sp"></span>
+    <button class="btn g" id="aa" aria-label="Accessibility settings">Aa</button>
+  </header>
+
+  <main id="main" tabindex="-1">
+<div class="pg"><h1>Guide</h1><p class="lead">Everything you need, from your first card to power-user shortcuts.</p>
+  <h2>Quick start</h2>
+  <ol><li>Open <a class="lnk" href="boards.html">Boards</a> and choose <strong>Start with Kanban</strong>.</li><li>Select <strong>+ Add card</strong> under a list, type a title and press <kbd>Enter</kbd>.</li><li>Drag the card to another list, or open it and use <strong>Move to list</strong>.</li><li>Open a card to add a description, labels, a due date and a checklist.</li></ol>
+  <h2>Keyboard shortcuts</h2>
+  <table><caption class="sr">Keyboard shortcuts</caption><thead><tr><th scope="col">Keys</th><th scope="col">Action</th></tr></thead><tbody>
+  <tr><td><kbd>Ctrl</kbd>/<kbd>⌘</kbd> + <kbd>K</kbd></td><td>Open the command menu</td></tr>
+  <tr><td><kbd>N</kbd></td><td>New card in the first list</td></tr>
+  <tr><td><kbd>L</kbd></td><td>New list</td></tr>
+  <tr><td><kbd>/</kbd></td><td>Search cards</td></tr>
+  <tr><td><kbd>Enter</kbd> on a card</td><td>Open the card</td></tr>
+  <tr><td><kbd>Alt</kbd> + arrow keys on a card</td><td>Move the card between or within lists</td></tr>
+  <tr><td><kbd>Esc</kbd></td><td>Close a dialog or cancel adding</td></tr></tbody></table>
+  <h2>Accessibility features</h2>
+  <ul><li>Full keyboard control, including moving cards without a mouse.</li><li>Screen-reader announcements when a card moves, and labeled buttons and fields.</li><li>The <strong>Aa</strong> button sets larger text, high contrast and reduced motion.</li><li>Light and dark themes that follow your device, and clear focus outlines.</li><li>A skip link, one main region per page and a logical heading order.</li></ul>
+  <h2>Questions</h2>
+  <details><summary>Where is my data stored?</summary><p>Only in this browser on this device. Clearing site data or switching browsers removes access to your boards, so export a backup regularly.</p></details>
+  <details><summary>How do I move boards to another device?</summary><p>Choose <strong>Export backup (JSON)</strong> in the command menu, then use <strong>Import backup</strong> on the other device.</p></details>
+  <details><summary>Can I undo a delete?</summary><p>Yes. After deleting a card, list or board, choose <strong>Undo</strong> in the message at the bottom of the screen within five seconds.</p></details></div>
+  </main>
+
+  <footer>
+    <p>© 2026 Flow. Original work. Your data stays on this device.</p>
+    <p><a href="guide.html">Guide</a> · <a href="sources.html">Sources and documentation</a></p>
+  </footer>
+
+  <dialog id="dlg"></dialog>
+  <div id="toast" role="status"></div>
+  <div id="live" class="sr" aria-live="polite"></div>
+  <noscript><p style="padding:20px">Flow needs JavaScript for its interactive features.</p></noscript>
+
+  <script src="js/shared.js"></script>
+</body>
+</html>
