@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Your boards. Everything is saved on this device.">
+  <title>Boards — Flow</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="app">
+  <a class="skip" href="#board">Skip to main content</a>
+
+  <header>
+    <a class="logo" href="index.html">Flow</a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="boards.html" aria-current="page">Boards</a>
+      <a href="guide.html">Guide</a>
+      <a href="sources.html">Sources</a>
+    </nav>
+    <div id="tools">
+      <select id="bs" aria-label="Board"></select>
+      <button class="btn g" id="bo">Board settings</button>
+      <span class="sp"></span>
+      <input type="search" id="q" placeholder="Search cards" aria-label="Search cards">
+      <select id="fl" aria-label="Filter by label"></select>
+      <select id="fd" aria-label="Filter by due date">
+        <option value="">Any date</option>
+        <option value="late">Overdue</option>
+        <option value="week">Due in 7 days</option>
+        <option value="none">No date</option>
+      </select>
+    </div>
+    <button class="btn g" id="aa" aria-label="Accessibility settings">Aa</button>
+    <button class="k" id="kb" aria-label="Command menu">⌘K</button>
+  </header>
+
+  <div id="board" role="main" aria-label="Board" tabindex="-1"></div>
+
+  <dialog id="dlg"></dialog>
+  <dialog id="pal" aria-label="Command menu"><input id="pq" placeholder="Type a command…" aria-label="Command"><ul id="pl" role="listbox"></ul></dialog>
+  <input type="file" id="imp" accept=".json" hidden>
+  <div id="toast" role="status"></div>
+  <div id="live" class="sr" aria-live="polite"></div>
+  <noscript><p style="padding:20px">Flow needs JavaScript for its interactive features.</p></noscript>
+
+  <script src="js/shared.js"></script>
+  <script src="js/boards.js"></script>
+</body>
+</html>
