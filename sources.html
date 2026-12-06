@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="How Flow was built, its original-work statement and the sources behind it.">
+  <title>Sources and documentation — Flow</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+
+  <header>
+    <a class="logo" href="index.html">Flow</a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="boards.html">Boards</a>
+      <a href="guide.html">Guide</a>
+      <a href="sources.html" aria-current="page">Sources</a>
+    </nav>
+    <span class="sp"></span>
+    <button class="btn g" id="aa" aria-label="Accessibility settings">Aa</button>
+  </header>
+
+  <main id="main" tabindex="-1">
+<div class="pg"><h1>Sources and documentation</h1><p class="lead">How Flow was built, what it uses and where its ideas come from.</p>
+  <h2>Project overview</h2>
+  <p><strong>Purpose:</strong> help organizations manage shared resources, information, requests and services in one visual place. <strong>Audience:</strong> beginners who need a simple board, and experienced users who want filters, limits, shortcuts and data export.</p>
+  <h2>Technology and code organization</h2>
+  <p>Flow is written from scratch in HTML5, CSS3 and plain JavaScript. It uses no frameworks, libraries, templates, images or web fonts, and the text uses each device’s system font. Each language lives in its own file:</p>
+  <ul><li><strong>index.html, boards.html, guide.html and sources.html:</strong> page structure and content. Every page shares the same header, footer and layout.</li><li><strong>css/styles.css:</strong> design tokens (colors, shadows), layout, components, then accessibility and responsive rules.</li><li><strong>js/shared.js:</strong> helpers, the dialog builder and accessibility settings used on every page.</li><li><strong>js/boards.js:</strong> saved data, rendering, events, drag and drop, the keyboard and the command menu.</li><li><strong>README.md:</strong> setup, file map and documentation for judges.</li></ul>
+  <h2>Originality and copyright</h2>
+  <p>All code, text and graphics on this site are original work. The illustration and icons are hand-drawn inline SVG. No third-party code, images, fonts or templates are included. Referenced works below are cited for ideas only, and no passages are reproduced. Design principles were informed by Apple’s guidelines <sup><a class="lnk" href="sources.html#s9" aria-label="See source 9">[9]</a></sup>, and no Apple assets are used.</p>
+  <h2>Accessibility statement</h2>
+  <p>Flow is built to target WCAG 2.2 Level AA <sup><a class="lnk" href="sources.html#s6" aria-label="See source 6">[6]</a></sup> and follows ARIA authoring practices <sup><a class="lnk" href="sources.html#s7" aria-label="See source 7">[7]</a></sup>. It has been tested by hand with a keyboard, but it has not had a formal third-party audit. Please report problems so they can be fixed.</p>
+  <h2>Sources</h2>
+  <ol class="src">
+  <li id="s1">Anderson, D. J. (2010). <em>Kanban: Successful Evolutionary Change for Your Technology Business.</em> Blue Hole Press.</li>
+  <li id="s2">Vacanti, D., &amp; Yeret, Y. (2020). <em>The Kanban Guide.</em> <a class="lnk" href="https://kanbanguides.org" target="_blank" rel="noopener">kanbanguides.org</a></li>
+  <li id="s3">Rubinstein, J. S., Meyer, D. E., &amp; Evans, J. E. (2001). Executive control of cognitive processes in task switching. <em>Journal of Experimental Psychology: Human Perception and Performance, 27</em>(4), 763–797.</li>
+  <li id="s4">Little, J. D. C. (1961). A proof for the queuing formula: L = λW. <em>Operations Research, 9</em>(3), 383–387.</li>
+  <li id="s5">Gawande, A. (2009). <em>The Checklist Manifesto: How to Get Things Right.</em> Metropolitan Books.</li>
+  <li id="s6">World Wide Web Consortium. (2023). <em>Web Content Accessibility Guidelines (WCAG) 2.2.</em> <a class="lnk" href="https://www.w3.org/TR/WCAG22/" target="_blank" rel="noopener">w3.org/TR/WCAG22</a></li>
+  <li id="s7">W3C Web Accessibility Initiative. <em>ARIA Authoring Practices Guide.</em> <a class="lnk" href="https://www.w3.org/WAI/ARIA/apg/" target="_blank" rel="noopener">w3.org/WAI/ARIA/apg</a></li>
+  <li id="s8">MDN Web Docs. <em>HTML Drag and Drop API</em> and <em>Web Storage API</em> (technical reference). <a class="lnk" href="https://developer.mozilla.org" target="_blank" rel="noopener">developer.mozilla.org</a></li>
+  <li id="s9">Apple Inc. <em>Human Interface Guidelines.</em> <a class="lnk" href="https://developer.apple.com/design/human-interface-guidelines/" target="_blank" rel="noopener">developer.apple.com/design</a></li></ol></div>
+  </main>
+
+  <footer>
+    <p>© 2026 Flow. Original work. Your data stays on this device.</p>
+    <p><a href="guide.html">Guide</a> · <a href="sources.html">Sources and documentation</a></p>
+  </footer>
+
+  <dialog id="dlg"></dialog>
+  <div id="toast" role="status"></div>
+  <div id="live" class="sr" aria-live="polite"></div>
+  <noscript><p style="padding:20px">Flow needs JavaScript for its interactive features.</p></noscript>
+
+  <script src="js/shared.js"></script>
+</body>
+</html>
